@@ -1,9 +1,10 @@
-package com.garciat.typeclasses;
+package com.garciat.typeclasses.typeclasses;
 
 import static com.garciat.typeclasses.TypeClasses.witness;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
+import com.garciat.typeclasses.TypeClasses;
 import com.garciat.typeclasses.api.Ty;
 import com.garciat.typeclasses.api.TypeClass;
 import com.garciat.typeclasses.testclasses.TestEq;

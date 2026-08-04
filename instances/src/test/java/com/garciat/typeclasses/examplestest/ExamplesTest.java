@@ -1,4 +1,4 @@
-package com.garciat.typeclasses;
+package com.garciat.typeclasses.examplestest;
 
 import static com.garciat.typeclasses.TypeClasses.witness;
 
